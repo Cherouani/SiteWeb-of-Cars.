@@ -1,0 +1,159 @@
+
+.ferrari-header {
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    padding: 70px 0;
+    background: linear-gradient(120deg, #080808, #280505);
+    border-bottom: 2px solid #e10600;
+}
+
+.ferrari-subtitle {
+    color: #e10600;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+
+.ferrari-header h1 {
+    color: white;
+    font-size: clamp(55px, 9vw, 100px);
+    font-weight: 900;
+    letter-spacing: 5px;
+    margin: 15px 0;
+}
+
+.ferrari-intro {
+    color: #ccc;
+    max-width: 550px;
+    line-height: 1.9;
+}
+
+.ferrari-models {
+    padding-top: 60px;
+    padding-bottom: 70px;
+}
+
+.models-title {
+    color: white;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+.models-title span {
+    color: #e10600;
+}
+
+.ferrari-model {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 70px;
+    background: #111;
+    border: 1px solid #292929;
+}
+
+.model-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 650px;
+    object-fit: cover;
+    background: #181818;
+}
+
+.model-info {
+    padding: 30px;
+}
+
+.model-number {
+    color: #e10600;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.model-info h2 {
+    color: white;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.model-info p {
+    color: #bbb;
+    line-height: 1.9;
+}
+
+.model-info h3 {
+    color: white;
+    font-size: 18px;
+    margin-top: 25px;
+}
+
+.model-info ul {
+    color: #bbb;
+    padding-left: 20px;
+    line-height: 2;
+}
+
+.model-info .model-price {
+    color: #ff3535;
+    font-size: 17px;
+    font-weight: 700;
+    margin-top: 25px;
+}
+
+.back-home {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.back-home a {
+    display: inline-block;
+    color: white;
+    background: #e10600;
+    padding: 14px 25px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.back-home a:hover {
+    background: #b30500;
+}
+
+.ferrari-footer {
+    text-align: center;
+    padding: 25px;
+    background: #111;
+    border-top: 1px solid #333;
+    color: #999;
+}
+
+.ferrari-footer p {
+    margin: 5px 0;
+}
+div > a > img {
+    width:160px;
+    height: 60px;
+    object-fit: contain;
+    display: block;
+    border: none;
+    background: transparent;
+}
+@media (max-width: 768px) {
+    .ferrari-header {
+        min-height: 300px;
+        padding: 50px 0;
+    }
+
+    .ferrari-models {
+        padding-top: 40px;
+    }
+
+    .model-info {
+        padding: 22px;
+    }
+
+    .model-image {
+        max-height: none;
+    }
+}

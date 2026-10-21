@@ -1,0 +1,198 @@
+body { margin: 0;
+    background-color: #0b0f12;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+.navbar {background-color: #090d10 !important;
+    padding: 18px 0;
+}
+
+div > a > img {
+    width:160px;
+    height: 60px;
+    object-fit: contain;
+    display: block;
+    border: none;
+    background: transparent;
+}
+.navbar-brand { font-size: 24px;}
+.nav-link {margin: 0 10px;
+    font-weight: bold;}
+.nav-link:hover,.nav-link.active { color: #ed233b !important;}
+.hero {
+    min-height: 360px;
+    padding: 65px 0;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg,rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.25)),
+        url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=80")
+        center/cover no-repeat;}
+.hero h1 { color: white;}
+.btn-danger {
+    background-color: #ed233b;
+    border-color: #ed233b;
+    border-radius: 8px;
+    padding: 10px 22px;
+}
+.btn-danger:hover {background-color: #c9142b;
+    border-color: #c9142b;
+}
+.car-card {
+    background-color: #101519;
+    color: white;
+    border: 1px solid #292f34;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.car-card img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.car-card .card-body {padding: 25px 15px;}
+@media (max-width: 767px) {
+    .hero {padding: 45px 0; background-position: center;}
+    .hero h1 {font-size: 36px;}
+    .car-card img { height: 280px;}
+}
+
+.bmw-page {
+    background: #0d0d0d;
+    color: white;
+}
+
+.bmw-banner {
+    min-height: 400px;
+    padding: 40px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background:
+        linear-gradient(#0008, #000b),
+        url("../img/bmw-m4-1.jpg") center/cover no-repeat;
+}
+
+.bmw-banner h1 {
+    font-size: clamp(38px, 7vw, 75px);
+    font-weight: 900;
+    letter-spacing: 4px;
+}
+
+.bmw-banner p,
+.model-label {
+    color: #159cff;
+    letter-spacing: 2px;
+}
+
+.model-box {
+    padding: 25px;
+    background: #171717;
+    border: 1px solid #303030;
+    border-radius: 14px;
+}
+
+.model-box h2 {
+    font-size: 35px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.model-box p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.features {
+    color: #ddd;
+    padding-left: 22px;
+    line-height: 2;
+}
+
+.gallery {
+    position: relative;
+    width: 100%;
+    background: #111;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.gallery-main {
+    width: 100%;
+    height: 400px;
+    object-fit: contain;
+    display: block;
+    background: #111;
+    image-rendering: auto;
+}
+.gallery-main {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+.gallery-thumbs {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+}
+.gallery-thumbs img {
+    width: calc(33.333% - 5px);
+    height: 85px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    opacity: .65;
+}
+
+.gallery-thumbs img.active,
+.gallery-thumbs img:hover {
+    opacity: 1;
+    border-color: #159cff;
+}
+
+.gallery-arrow {
+    position: absolute;
+    top: 42%;
+    border: 0;
+    border-radius: 50%;
+    background: #000b;
+    color: white;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+.gallery-arrow.prev {left: 10px;}.gallery-arrow.next {right: 10px;}
+.price-box {
+    margin-top: 25px;
+    padding: 18px;
+    border-left: 4px solid #159cff;
+    background: #222;
+    border-radius: 5px;
+}
+.price-box small {
+    color: #159cff;
+    letter-spacing: 1px;
+}
+.price-box h3 {
+    margin: 8px 0;
+    font-weight: bold;
+    color: #fff;
+}
+.price-box span {
+    font-size: 12px;
+    color: #aaa;
+}
+@media (max-width: 767px) {
+    .gallery-main {
+        height: 280px;
+    }
+    .gallery-thumbs img {
+        height: 65px;
+    }
+
+    .model-box {
+        padding: 15px;
+    }
+}

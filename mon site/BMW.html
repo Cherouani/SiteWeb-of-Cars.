@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WORLD OF CARS | BMW</title>
+
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/monstyle.css">
+</head>
+
+<body class="bmw-page">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+             <img src="assets/img/logo.png"
+         alt="WORLD OF CARS"
+         class="logo-img">
+            WORLD OF <span class="text-danger">CARS</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="BMW.html">BMW</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Ferrari.html">Ferrari</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Mercedes.html">Mercedes</a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<header class="bmw-banner">
+    <div>
+        <p>THE ULTIMATE DRIVING EXPERIENCE</p>
+        <h1>BMW M SERIES</h1>
+        <a href="#models" class="btn btn-primary mt-3">
+            DISCOVER OUR MODELS
+        </a>
+    </div>
+</header>
+
+<main class="container py-5" id="models">
+
+    <div class="text-center mb-5">
+        <h2>DISCOVER BMW</h2>
+        <p class="text-secondary">
+            Performance, elegance and innovation.
+        </p>
+    </div>
+    <section class="model-box mb-5">
+        <div class="row g-4 align-items-center">
+
+            <div class="col-lg-6">
+                <div class="gallery" data-gallery>
+                    <img class="gallery-main"
+                         src="assets/img/bmw-m4-1.jpg"
+                         alt="BMW M4">
+
+                    <button class="gallery-arrow prev"
+                            onclick="moveImage(this, -1)">&#10094;</button>
+                    <button class="gallery-arrow next"
+                            onclick="moveImage(this, 1)">&#10095;</button>
+
+                    <div class="gallery-thumbs">
+                        <img src="assets/img/bmw-m4-1.jpg"
+                             class="active" alt="BMW M4 front"
+                             onclick="selectImage(this)">
+                        <img src="assets/img/bmw-m4-2.jpg"
+                             alt="BMW M4 side"
+                             onclick="selectImage(this)">
+                        <img src="assets/img/bmw-m4-3.jpg"
+                             alt="BMW M4 rear"
+                             onclick="selectImage(this)">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <span class="model-label">BMW M SERIES</span>
+                <h2>BMW M4</h2>
+                <p>
+                    La BMW M4 est un coupé sportif qui combine
+                    un design agressif, une puissance impressionnante
+                    et une conduite dynamique.
+                </p>
+
+                <h5>Caractéristiques</h5>
+                <ul class="features">
+                    <li>Moteur sportif 6 cylindres selon version</li>
+                    <li>Boîte manuelle ou automatique selon version</li>
+                    <li>Intérieur sportif et équipements modernes</li>
+                    <li>Design aérodynamique</li>
+                </ul>
+
+                <div class="price-box">
+                    <small>PRIX INDICATIF</small>
+                    <h3>1 200 000 DH</h3>
+                    <span>Prix de démonstration à remplacer</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="model-box mb-5">
+        <div class="row g-4 align-items-center">
+
+            <div class="col-lg-6">
+                <div class="gallery">
+    <button class="gallery-arrow prev"
+            onclick="moveImage(this, -1)">❮</button>
+
+    <img src="assets/img/bmw-m5-1.jpg"
+         alt="BMW M5"
+         class="gallery-main">
+
+    <button class="gallery-arrow next"
+            onclick="moveImage(this, 1)">❯</button>
+
+    <div class="gallery-thumbs" style="display: none;">
+        <img src="assets/img/bmw-m5-1.jpg" class="active" alt="BMW M4">
+        <img src="assets/img/bmw-m5-2.jpg" alt="BMW M4">
+        <img src="assets/img/bmw-m5-3.jpg" alt="BMW M4">
+    </div>
+</div>
+            </div>
+            <div class="col-lg-6">
+                <span class="model-label">BMW M SERIES</span>
+                <h2>BMW M5</h2>
+                <p>
+                    La BMW M5 associe le confort d'une berline de luxe
+                    aux performances d'une voiture sportive.
+                </p>
+
+                <h5>Caractéristiques</h5>
+                <ul class="features">
+                    <li>Motorisation haute performance</li>
+                    <li>Habitacle spacieux et luxueux</li>
+                    <li>Technologies d'aide à la conduite</li>
+                    <li>Confort pour les longs trajets</li>
+                </ul>
+
+                <div class="price-box">
+                    <small>PRIX INDICATIF</small>
+                    <h3>1 500 000 DH</h3>
+                    <span>Prix de démonstration à remplacer</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BMW M3 -->
+    <section class="model-box mb-5">
+        <div class="row g-4 align-items-center">
+
+            <div class="col-lg-6">
+                <div class="gallery">
+    <button class="gallery-arrow prev"
+            onclick="moveImage(this, -1)">❮</button>
+
+    <img src="assets/img/bmw-m3-1.jpg"
+         alt="BMW M4"
+         class="gallery-main">
+
+    <button class="gallery-arrow next"
+            onclick="moveImage(this, 1)">❯</button>
+
+    <div class="gallery-thumbs" style="display: none;">
+        <img src="assets/img/bmw-m3-1.jpg" class="active" alt="BMW M4">
+        <img src="assets/img/bmw-m3-2.jpg" alt="BMW M4">
+        <img src="assets/img/bmw-m3-3.jpg" alt="BMW M4">
+    </div>
+</div>
+            </div>
+            <div class="col-lg-6">
+                <span class="model-label">BMW M SERIES</span>
+                <h2>BMW M3</h2>
+                <p>
+                    La BMW M3 est une berline sportive connue pour
+                    son équilibre entre performances, précision
+                    de conduite et praticité au quotidien.
+                </p>
+
+                <h5>Caractéristiques</h5>
+                <ul class="features">
+                    <li>Moteur 6 cylindres selon version</li>
+                    <li>Direction précise et conduite dynamique</li>
+                    <li>Habitacle moderne et sportif</li>
+                    <li>Utilisation quotidienne et sportive</li>
+                </ul>
+
+                <div class="price-box">
+                    <small>PRIX INDICATIF</small>
+                    <h3>1 100 000 DH</h3>
+                    <span>Prix de démonstration à remplacer</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/monscript.js"></script>
+
+</body>
+</html>
