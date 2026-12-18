@@ -1,0 +1,4 @@
+
+.theme-ferrari  { --bg: #0b0b0b; --surface: #111;    --border: #292929; --accent: #e10600; }
+.theme-ferrari .page-hero .eyebrow { color: #ff9a90; }
+.theme-ferrari .page-hero  { background: linear-gradient(rgba(0, 0, 0, .5), rgba(40, 5, 5, .85)), url("../img/ferrari-1.jpg") center / cover no-repeat; }
